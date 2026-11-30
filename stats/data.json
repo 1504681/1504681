@@ -1,9 +1,9 @@
 {
- "updated": "29 Nov 2026 20:42 UTC",
- "total": 28446,
- "total_d30": -1913,
- "best_rank": 360,
- "hub_total": 3664,
+ "updated": "30 Nov 2026 08:44 UTC",
+ "total": 27356,
+ "total_d30": -1735,
+ "best_rank": 361,
+ "hub_total": 3678,
  "plugins": [
   {
    "id": "bank-tab-organizer",
@@ -11,9 +11,9 @@
    "description": "Organize your bank with category overlays, item sorting by stats/skill, and step-by-step reordering",
    "repo": "https://github.com/1504681/BankOrganizerPlugin",
    "hub": "https://runelite.net/plugin-hub/show/bank-tab-organizer",
-   "installs": 16184,
-   "rank": 360,
-   "d30": -835
+   "installs": 15569,
+   "rank": 361,
+   "d30": -795
   },
   {
    "id": "afk-crab-helper",
@@ -21,9 +21,9 @@
    "description": "Provides a distraction-reducing overlay when training on the Gemstone Crab",
    "repo": "https://github.com/1504681/afk-crab-helper",
    "hub": "https://runelite.net/plugin-hub/show/afk-crab-helper",
-   "installs": 9792,
-   "rank": 500,
-   "d30": -2051
+   "installs": 9397,
+   "rank": 504,
+   "d30": -1837
   },
   {
    "id": "floor-replacer",
@@ -31,9 +31,9 @@
    "description": "Paints every floor tile in the scene a single colour of your choice",
    "repo": "https://github.com/1504681/FloorReplacer",
    "hub": "https://runelite.net/plugin-hub/show/floor-replacer",
-   "installs": 834,
-   "rank": 1470,
-   "d30": 285
+   "installs": 807,
+   "rank": 1469,
+   "d30": 255
   },
   {
    "id": "ground-items-modifiable",
@@ -41,9 +41,9 @@
    "description": "Ground Items with custom tile fill and outline colours, renameable items and item icons drawn on the ground",
    "repo": "https://github.com/1504681/GroundItemsModifiable",
    "hub": "https://runelite.net/plugin-hub/show/ground-items-modifiable",
-   "installs": 720,
-   "rank": 1534,
-   "d30": 418
+   "installs": 690,
+   "rank": 1538,
+   "d30": 382
   },
   {
    "id": "cox-storage-planner",
@@ -51,9 +51,9 @@
    "description": "Plan what to deposit and withdraw at each Chambers of Xeric storage unit, and track the doses you need for Olm",
    "repo": "https://github.com/1504681/CoxStoragePlanner",
    "hub": "https://runelite.net/plugin-hub/show/cox-storage-planner",
-   "installs": 411,
-   "rank": 1794,
-   "d30": 107
+   "installs": 402,
+   "rank": 1785,
+   "d30": 105
   },
   {
    "id": "shop-restock-alert",
@@ -61,9 +61,9 @@
    "description": "Times shop restock ticks, counts down with dings and shows when sold items clear so you can plan around the next restock",
    "repo": "https://github.com/1504681/ShopRestockAlert",
    "hub": "https://runelite.net/plugin-hub/show/shop-restock-alert",
-   "installs": 215,
-   "rank": 2124,
-   "d30": 110
+   "installs": 202,
+   "rank": 2138,
+   "d30": 101
   },
   {
    "id": "chat-regex-filter",
@@ -72,8 +72,8 @@
    "repo": "https://github.com/1504681/ChatRegexFilter",
    "hub": "https://runelite.net/plugin-hub/show/chat-regex-filter",
    "installs": 193,
-   "rank": 2175,
-   "d30": 36
+   "rank": 2162,
+   "d30": 37
   },
   {
    "id": "lightbearer-helper",
@@ -81,8 +81,8 @@
    "description": "Highlights when to swap the Lightbearer for your other rings and pulses the spec orb when spec is ready",
    "repo": "https://github.com/1504681/LightbearerHelper",
    "hub": "https://runelite.net/plugin-hub/show/lightbearer-helper",
-   "installs": 97,
-   "rank": 2513,
+   "installs": 96,
+   "rank": 2507,
    "d30": 17
   }
  ]
