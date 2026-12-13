@@ -10,14 +10,14 @@ I write [RuneLite](https://runelite.net) plugins for Old School RuneScape. The c
 <!-- plugins:start -->
 | Plugin | What it does | Installs | 30 days |
 |---|---|---:|---:|
-| [Bank Tab Organizer](https://runelite.net/plugin-hub/show/bank-tab-organizer) ([source](https://github.com/1504681/BankOrganizerPlugin)) | Organize your bank with category overlays, item sorting by stats/skill, and step-by-step reordering | 16,738 | +1,559 |
-| [AFK Crab Helper](https://runelite.net/plugin-hub/show/afk-crab-helper) ([source](https://github.com/1504681/afk-crab-helper)) | Provides a distraction-reducing overlay when training on the Gemstone Crab | 9,959 | -464 |
-| [Floor Painter](https://runelite.net/plugin-hub/show/floor-replacer) ([source](https://github.com/1504681/FloorReplacer)) | Paints every floor tile in the scene a single colour of your choice | 989 | +308 |
-| [Ground Items Modifiable](https://runelite.net/plugin-hub/show/ground-items-modifiable) ([source](https://github.com/1504681/GroundItemsModifiable)) | Ground Items with custom tile fill and outline colours, renameable items and item icons drawn on the ground | 926 | +383 |
-| [CoX Storage Planner](https://runelite.net/plugin-hub/show/cox-storage-planner) ([source](https://github.com/1504681/CoxStoragePlanner)) | Plan what to deposit and withdraw at each Chambers of Xeric storage unit, and track the doses you need for Olm | 441 | +75 |
-| [Shop Restock Alert](https://runelite.net/plugin-hub/show/shop-restock-alert) ([source](https://github.com/1504681/ShopRestockAlert)) | Times shop restock ticks, counts down with dings and shows when sold items clear so you can plan around the next restock | 269 | +67 |
-| [Chat Regex Filter](https://runelite.net/plugin-hub/show/chat-regex-filter) ([source](https://github.com/1504681/ChatRegexFilter)) | Hides or rewrites any chatbox line that matches your regular expressions, whatever chat type it came from | 224 | +18 |
-| [Lightbearer Helper](https://runelite.net/plugin-hub/show/lightbearer-helper) ([source](https://github.com/1504681/LightbearerHelper)) | Highlights when to swap the Lightbearer for your other rings and pulses the spec orb when spec is ready | 93 | +13 |
+| [Bank Tab Organizer](https://runelite.net/plugin-hub/show/bank-tab-organizer) ([source](https://github.com/1504681/BankOrganizerPlugin)) | Organize your bank with category overlays, item sorting by stats/skill, and step-by-step reordering | 17,558 | +1,601 |
+| [AFK Crab Helper](https://runelite.net/plugin-hub/show/afk-crab-helper) ([source](https://github.com/1504681/afk-crab-helper)) | Provides a distraction-reducing overlay when training on the Gemstone Crab | 10,444 | -567 |
+| [Floor Painter](https://runelite.net/plugin-hub/show/floor-replacer) ([source](https://github.com/1504681/FloorReplacer)) | Paints every floor tile in the scene a single colour of your choice | 1,037 | +324 |
+| [Ground Items Modifiable](https://runelite.net/plugin-hub/show/ground-items-modifiable) ([source](https://github.com/1504681/GroundItemsModifiable)) | Ground Items with custom tile fill and outline colours, renameable items and item icons drawn on the ground | 986 | +387 |
+| [CoX Storage Planner](https://runelite.net/plugin-hub/show/cox-storage-planner) ([source](https://github.com/1504681/CoxStoragePlanner)) | Plan what to deposit and withdraw at each Chambers of Xeric storage unit, and track the doses you need for Olm | 472 | +80 |
+| [Shop Restock Alert](https://runelite.net/plugin-hub/show/shop-restock-alert) ([source](https://github.com/1504681/ShopRestockAlert)) | Times shop restock ticks, counts down with dings and shows when sold items clear so you can plan around the next restock | 280 | +63 |
+| [Chat Regex Filter](https://runelite.net/plugin-hub/show/chat-regex-filter) ([source](https://github.com/1504681/ChatRegexFilter)) | Hides or rewrites any chatbox line that matches your regular expressions, whatever chat type it came from | 234 | +16 |
+| [Lightbearer Helper](https://runelite.net/plugin-hub/show/lightbearer-helper) ([source](https://github.com/1504681/LightbearerHelper)) | Highlights when to swap the Lightbearer for your other rings and pulses the spec orb when spec is ready | 96 | +13 |
 <!-- plugins:end -->
 
 Found a bug or want something added? Open an issue on the plugin's repo.
